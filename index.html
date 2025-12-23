@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Вычисление модуля числа</title>
+  <script type="text/javascript">
+    function calcAbs(obj) {
+      var x = Number(obj.num.value);
+      var result;
+
+      if (x >= 0) {
+        result = x;
+      } else {
+        result = -x;
+      }
+
+      obj.res.value = result;
+    }
+  </script>
+</head>
+
+<body>
+  <h4>Вычисление модуля числа</h4>
+
+  <form name="form1">
+    Введите число:
+    <input type="text" name="num"><br><br>
+
+    <input type="button" value="Вычислить"
+           onClick="calcAbs(form1)">
+    <input type="reset" value="Очистить"><br><br>
+
+    Модуль числа:
+    <input type="text" name="res">
+  </form>
+</body>
+</html>
